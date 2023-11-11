@@ -1,0 +1,27 @@
+This plugin is known to work with the following LSP servers:
+
+- [rust-analyzer](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#rust_analyzer) (Rust)
+- [sumneko](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#sumneko_lua) (Lua)
+- [null-ls](https://github.com/jose-elias-alvarez/null-ls.nvim) (generic)
+- [gopls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#gopls) (Go [[*issue]](https://github.com/j-hui/fidget.nvim/issues/19))
+- [tsserver](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#tsserver) (Typescript, Javascript [[*caveat]](https://github.com/j-hui/fidget.nvim/issues/17#issuecomment-1037164904))
+- [hls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#hls) (Haskell)
+- [clangd](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#clangd) (C, C++, Objective-C)
+- [pyright](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#pyright) (Python)
+- [kotlin-language-server](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#kotlin_language_server) (Kotlin)
+- [dartls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#dartls) (Dart [[*does not work with flutter-tools.nvim]](https://github.com/j-hui/fidget.nvim/issues/17#issuecomment-1046054946))
+- [erlangls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#erlangls) (Erlang)
+- [solargraph](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#solargraph) (Ruby)
+- [jdtls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#jdtls) (Java)
+
+And doesn't (yet) work with the following:
+
+- [elixirls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#elixirls) (Elixir, see [elixir-lsp/elixir-ls#848](https://github.com/elixir-lsp/elixir-ls/issues/848))
+
+Please raise an issue if there's something missing or incorrect here.
+
+----
+
+Note that Fidget relies on LSP servers sending `$/progress` messages in accordance to the [progress notification spec](https://microsoft.github.io/language-server-protocol/specifications/specification-current/#progress). We build on top of Neovim's built-in [`$/progress` handler](https://github.com/neovim/neovim/blob/e9b9a86cd5a555943b87f0ba40c4527561c3c124/runtime/lua/vim/lsp/handlers.lua#L23-L57); Fidget simply consumes from the message buffer handler populates.
+
+So if you notice that Fidget doesn't work with a particular language server (but works fine for others), it is _probably_ due to that server, or your configuration of it.
