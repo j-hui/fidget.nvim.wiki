@@ -1,8 +1,8 @@
 This plugin is known to work with the following LSP servers:
 
 - [rust-analyzer](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#rust_analyzer) (Rust)
-- [sumneko](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#sumneko_lua) (Lua)
-- [null-ls](https://github.com/jose-elias-alvarez/null-ls.nvim) (generic)
+- [lua_ls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#lua_ls) (Lua)
+- [none-ls](https://github.com/nvimtools/none-ls.nvim) (generic)
 - [gopls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#gopls) (Go; [*note](https://github.com/j-hui/fidget.nvim/issues/19))
 - [tsserver](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#tsserver) (Typescript, Javascript; [*caveat](https://github.com/j-hui/fidget.nvim/issues/17#issuecomment-1037164904))
 - [hls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#hls) (Haskell)
