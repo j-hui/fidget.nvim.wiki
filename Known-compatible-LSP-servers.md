@@ -15,6 +15,8 @@ This plugin is known to work with the following LSP servers:
 - [jdtls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#jdtls) (Java)
 - [phpactor](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#phpactor) (PHP)
 - [julials](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#julials) (Julia)
+- [nextls](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#nextls) (Elixir)
+- [lexical](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#lexical) (Elixir)
 
 And doesn't (yet) work with the following:
 
